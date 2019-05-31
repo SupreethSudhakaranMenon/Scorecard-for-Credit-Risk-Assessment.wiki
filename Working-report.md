@@ -7,6 +7,9 @@
 **26th May** - Added new DB table for the fourth screen and added Service Interface File for the fourth screen.  
 **27th May** - Service Java File was added to the Files.  
 **28th May** - Service Impl Java File related to Scorecard Screen was added and will be linked to the repositories.  
-**29th May** -   
+**29th May** - Repository Java file and entity file related to the Screen were added.  
+**30th May** - Main Java File for the screen was added to the filesystem in the entities package.  
+**31st May** - Controller File was added to the "controllers" package for the usage of **GET** , **POST** methods.  
+
 
 
