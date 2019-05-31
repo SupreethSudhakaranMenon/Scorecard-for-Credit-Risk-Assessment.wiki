@@ -5,6 +5,8 @@
 **24th May** - Designed and discussed the UI for Criteria Screen and also added DB table related to this screen in sql file.  
 **25th May** - Insertion of Radio Buttons in the UI.  
 **26th May** - Added new DB table for the fourth screen and added Service Interface File for the fourth screen.  
-**27th May** - Service Impl Java File was added to the Files and will be linked to the repositories.  
+**27th May** - Service Java File was added to the Files.  
+**28th May** - Service Impl Java File related to Scorecard Screen was added and will be linked to the repositories.  
+**29th May** -   
 
 
