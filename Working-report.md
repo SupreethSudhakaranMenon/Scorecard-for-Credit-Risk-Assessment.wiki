@@ -10,7 +10,7 @@
 **29th May** - Repository Java file and entity file related to the Screen were added.  
 **30th May** - Main Java File for the screen was added to the filesystem in the entities package.  
 **31st May** - Controller File was added to the "controllers" package for the usage of **GET** , **POST** methods.  
-**1st June** - Html files were added to the templates folder used to GET , UPDATE the details of the user.  
+**1st June** - Html files were added to the templates folder which are used to GET , UPDATE the details of the user.  
 
 
 
