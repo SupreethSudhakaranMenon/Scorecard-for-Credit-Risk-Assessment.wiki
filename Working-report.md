@@ -11,6 +11,8 @@
 **30th May** - Main Java File for the screen was added to the filesystem in the entities package.  
 **31st May** - Controller File was added to the "controllers" package for the usage of **GET** , **POST** methods.  
 **1st June** - Html files were added to the templates folder which are used to GET , UPDATE the details of the user.  
+**2nd June** - Discussed with the mentor on improving the work.  
+**3rd June** - Worked on Primary issues of UI buttons , changes in the field size , replacements of the names of button , updation in the sql file , alignment of the tickbox in the form
 
 
 
