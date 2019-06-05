@@ -14,6 +14,7 @@
 **2nd June** - Discussed with the mentor on improving the work.  
 **3rd June** - Worked on Primary issues of UI buttons , changes in the field size , replacements of the names of button , updation in the sql file , alignment of the tickbox in the form.  
 **4th June** - Added the javascript files needed for the UI and the footer related files in the fiesystem and also added stylesheet(css) in the filesystem.  
+**5th June** - Add popup messages to the pages.    
 
 
 
