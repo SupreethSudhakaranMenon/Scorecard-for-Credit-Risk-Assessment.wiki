@@ -8,13 +8,15 @@
 **27th May** - Service Java File was added to the Files.  
 **28th May** - Service Impl Java File related to Scorecard Screen was added and will be linked to the repositories.  
 **29th May** - Repository Java file and entity file related to the Screen were added.  
-**30th May** - Main Java File for the screen was added to the filesystem in the entities package.  
+**30th May** - Main Java File for the screen was added to the file-system in the entities package.  
 **31st May** - Controller File was added to the "controllers" package for the usage of **GET** , **POST** methods.  
 **1st June** - Html files were added to the templates folder which are used to GET , UPDATE the details of the user.  
 **2nd June** - Discussed with the mentor on improving the work.  
 **3rd June** - Worked on Primary issues of UI buttons , changes in the field size , replacements of the names of button , updation in the sql file , alignment of the tickbox in the form.  
-**4th June** - Added the javascript files needed for the UI and the footer related files in the fiesystem and also added stylesheet(css) in the filesystem.  
-**5th June** - Add popup messages to the pages.    
+**4th June** - Added the java script files needed for the UI and the footer related files in the file-system and also added stylesheet(css) in the file-system.  
+**5th June** - Add popup messages to the pages.  
+**6th June** - Have gone through the JSON documentations , and its implementations used.  
+**7th June** - Added **GET** request method for obtaining data from JSON file and was able to put it up on the console.    
 
 
 
