@@ -16,7 +16,8 @@
 **4th June** - Added the java script files needed for the UI and the footer related files in the file-system and also added stylesheet(css) in the file-system.  
 **5th June** - Add popup messages to the pages.  
 **6th June** - Have gone through the JSON documentations , and its implementations used.  
-**7th June** - Added **GET** request method for obtaining data from JSON file and was able to put it up on the console.    
+**7th June** - Added **GET** request method for obtaining data from JSON file and was able to put it up on the console.  
+**10th June** - Added filter bar in the details page of the characteristic screen.     
 
 
 
