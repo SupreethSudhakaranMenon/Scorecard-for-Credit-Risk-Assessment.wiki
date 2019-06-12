@@ -18,7 +18,8 @@
 **6th June** - Have gone through the JSON documentations , and its implementations used.  
 **7th June** - Added **GET** request method for obtaining data from JSON file and was able to put it up on the console.  
 **10th June** - Added filter bar in the details page of the characteristic screen **not fully functional**.  
-**11th June** - Worked on importing the dropdowns from json file.   
+**11th June** - Worked on importing the dropdowns from json file.  
+**12th June** - Configured the project for Intellij and added new files as required for the migration from springtoolsuite to IntelliJ    
 
 
 
