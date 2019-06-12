@@ -17,7 +17,8 @@
 **5th June** - Add popup messages to the pages.  
 **6th June** - Have gone through the JSON documentations , and its implementations used.  
 **7th June** - Added **GET** request method for obtaining data from JSON file and was able to put it up on the console.  
-**10th June** - Added filter bar in the details page of the characteristic screen.     
+**10th June** - Added filter bar in the details page of the characteristic screen **not fully functional**.  
+**11th June** - Worked on importing the dropdowns from json file.   
 
 
 
