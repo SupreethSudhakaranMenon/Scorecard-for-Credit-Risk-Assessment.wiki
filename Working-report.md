@@ -22,7 +22,8 @@
 **12th June** - Configured the project for Intellij and added new files as required for the migration from springtoolsuite to IntelliJ Ide.    
 **13th June** - Build functions for populating html dropdowns for characteristic screen using JS and JSON.  
 **14th June** - Started implementing the onhover and onclick functionalities for the tables in feature details screen.  
-**17th June** - Was able to make the functions run properly and migrated the functions to a new file.       
+**17th June** - Was able to make the functions run properly and migrated the functions to a new file.  
+**18th June** - Added JS functions and CSS used in mifos web-app for some of the functionalities in my UI.      
 
 
 
