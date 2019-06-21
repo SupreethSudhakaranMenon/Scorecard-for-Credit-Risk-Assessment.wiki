@@ -27,6 +27,7 @@
 **19th June** - Updated the CSS files for Characteristic Screen.  
 **20th June** - Updated the CSS files for Characteristic Screen.  
 **21st June** - Updated the CSS files for Characteristic Screen Details.
+
       
 
 
