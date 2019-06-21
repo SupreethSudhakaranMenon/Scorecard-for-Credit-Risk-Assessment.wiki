@@ -23,7 +23,11 @@
 **13th June** - Build functions for populating html dropdowns for characteristic screen using JS and JSON.  
 **14th June** - Started implementing the onhover and onclick functionalities for the tables in feature details screen.  
 **17th June** - Was able to make the functions run properly and migrated the functions to a new file.  
-**18th June** - Added JS functions and CSS used in mifos web-app for some of the functionalities in my UI.      
+**18th June** - Added JS functions and CSS used in mifos web-app for some of the functionalities in my UI.  
+**19th June** - Updated the CSS files for Characteristic Screen.  
+**20th June** - Updated the CSS files for Characteristic Screen.  
+**21st June** - Updated the CSS files for Characteristic Screen Details.
+      
 
 
 
