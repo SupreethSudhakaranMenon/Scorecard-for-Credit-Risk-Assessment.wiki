@@ -27,6 +27,9 @@
 **19th June** - Updated the CSS files for Characteristic Screen.  
 **20th June** - Updated the CSS files for Characteristic Screen.  
 **21st June** - Updated the CSS files for Characteristic Screen Details.
+**22nd June** - Added the fonts files and font-awesome.css files as used in the mifos web-app and linked it with the UI for the characteristic screen.  
+  
+
 
       
 
