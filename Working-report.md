@@ -30,7 +30,8 @@
 **22nd June** - Added the fonts files and font-awesome.css files as used in the mifos web-app and linked it with the UI for the characteristic screen.   
 **23rd June** - Updated the CSS files for Configuration Screen.    
 **24th June** - Updated the CSS files for Configuration Screen.   
-**25th June** - Updated the CSS files for Configuration Screen Details.  
+**25th June** - Updated the CSS files for Configuration Screen Details.  '
+**26th June** - Added the fonts files and font-awesome.css files as used in the mifos web-app and linked it with the UI for the configuration screen.  
 
   
 
